@@ -1,0 +1,28 @@
+[
+  {
+    "file": "src/main.c",
+    "arguments": [
+      "gcc",
+      "-o",
+      "out/main.o",
+      "-Iinc",
+      "src/main.c",
+      "-c"
+    ],
+    "directory": "/home/richardo/projects/http_server",
+    "output": "out/main.o"
+  },
+  {
+    "file": "src/test.c",
+    "arguments": [
+      "gcc",
+      "-o",
+      "out/test.o",
+      "-Iinc",
+      "src/test.c",
+      "-c"
+    ],
+    "directory": "/home/richardo/projects/http_server",
+    "output": "out/test.o"
+  }
+]
